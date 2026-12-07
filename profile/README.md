@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>WhatsApp, email and SMS from your own number, mailbox and Android phone, in one API request.</b><br>
-  Free plan, unlimited messages, no per-message fees. EU-hosted.
+  Free plan with unlimited WhatsApp messages, no credit card, no per-message fees. EU-hosted.
 </p>
 
 <p align="center">
@@ -30,37 +30,37 @@
 | **Email** | Your own mailbox | IMAP/SMTP (Gmail, your own domain). Outlook and Microsoft 365 not supported yet. |
 | **SMS** | Your own Android phone | Its SIM, through our [open source Android app](https://github.com/UnlimitedMessaging/unlimited-messaging-android). |
 
-One `POST /message` can go out on all three channels at once. Inbound messages arrive in the app and as webhooks.
+One `POST /message` can go out on all three channels at once. Inbound messages arrive in the app, through the API and MCP, and as webhooks (Max plan).
 
-### Four ways to use it
+### Five ways to use it
 
 1. **MCP server** for Claude, ChatGPT, Cursor, VS Code and any MCP client: `https://mcp.unlimitedmessaging.app` (remote, OAuth 2.1, no API key). Official MCP Registry name: `app.unlimitedmessaging/mcp`. [Setup guide](https://github.com/UnlimitedMessaging/unlimited-messaging-mcp)
 2. **REST API and SDKs**: [TypeScript on npm](https://www.npmjs.com/package/@unlimited-messaging/sdk) and [Python on PyPI](https://pypi.org/project/unlimited-messaging). [API docs](https://docs.unlimitedmessaging.app)
-3. **n8n**: the [n8n-nodes-unlimited-messaging](https://www.npmjs.com/package/n8n-nodes-unlimited-messaging) community node for no-code workflows.
-4. **Web app**: [app.unlimitedmessaging.app](https://app.unlimitedmessaging.app?utm_source=github&utm_medium=readme&utm_campaign=org-profile) to link accounts, send and read messages without code.
+3. **n8n**: the [n8n-nodes-unlimited-messaging](https://github.com/UnlimitedMessaging/n8n-nodes-unlimited-messaging) community node for no-code workflows.
+4. **WordPress / WooCommerce**: the [Unlimited Messaging plugin](https://wordpress.org/plugins/unlimitedmessaging-app/) on wordpress.org.
+5. **Web app**: [app.unlimitedmessaging.app](https://app.unlimitedmessaging.app?utm_source=github&utm_medium=readme&utm_campaign=org-profile) to link accounts, send and read messages without code.
 
 ### Repositories
 
 | Repository | What it is |
 | --- | --- |
 | [unlimited-messaging-mcp](https://github.com/UnlimitedMessaging/unlimited-messaging-mcp) | Hosted MCP server: setup per client, tools, ready-to-paste configs, `server.json` |
-| [unlimited-messaging-sdk](https://github.com/UnlimitedMessaging/unlimited-messaging-sdk) | OpenAPI spec, official TypeScript and Python SDKs, n8n node source |
+| [unlimited-messaging-sdk](https://github.com/UnlimitedMessaging/unlimited-messaging-sdk) | OpenAPI spec, official TypeScript and Python SDKs, WordPress plugin source |
 | [unlimited-messaging-android](https://github.com/UnlimitedMessaging/unlimited-messaging-android) | Open source Android app that sends and receives SMS from your own phone |
+| [n8n-nodes-unlimited-messaging](https://github.com/UnlimitedMessaging/n8n-nodes-unlimited-messaging) | n8n community node: send and read WhatsApp, email and SMS in workflows |
 
 ### Pricing
 
 No per-message fees. [Start free, no credit card.](https://app.unlimitedmessaging.app?utm_source=github&utm_medium=readme&utm_campaign=org-profile)
 
-| | Free | Medium 19 EUR/mo | Max 29 EUR/mo |
+| | Free 0 EUR | Medium 13 EUR/mo | Max 19 EUR/mo |
 | :--- | :---: | :---: | :---: |
-| Unlimited messages | ✓ | ✓ | ✓ |
-| WhatsApp + email + SMS in one request | ✓ | ✓ | ✓ |
+| Unlimited WhatsApp messages | ✓ | ✓ | ✓ |
+| Email, SMS and WhatsApp + email + SMS in one request | ✓ | ✓ | ✓ |
 | MCP server, API, SDKs, web app | ✓ | ✓ | ✓ |
-| Webhook message reception | | ✓ | ✓ |
-| WhatsApp media messages | | ✓ | ✓ |
-| Templating and dynamic variables | | | ✓ |
-| Advanced analytics and Excel export | | | ✓ |
-| "Sent with UnlimitedMessaging.app" footer | Free only | | |
+| No "Sent with UnlimitedMessaging.app" footer | | ✓ | ✓ |
+| Webhooks | | | ✓ |
+| Media and attachments | | | ✓ |
 
 Full details on [unlimitedmessaging.app/pricing](https://unlimitedmessaging.app/pricing?utm_source=github&utm_medium=readme&utm_campaign=org-profile).
 
